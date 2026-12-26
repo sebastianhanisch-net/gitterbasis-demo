@@ -77,6 +77,19 @@ Weiter unten: vier Experimente (**🔬 Dieselben Punkte, andere Basis**, **🔬 
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/gitterbasis-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein Gitter ist eine Menge von Punkten in regelmäßigen Reihen. Man beschreibt es mit zwei Schritten (der Basis): Aus ganzzahlig vielen Schritten jeder Art erreicht man jeden Punkt. Dieselben Punkte lassen sich mit sehr verschiedenen Schrittpaaren beschreiben, zum Beispiel mit zwei langen, fast gleich gerichteten oder mit zwei kurzen, fast rechtwinkligen.
+
+Wer zu einem beliebigen Ort den nächsten Punkt sucht und dafür die Schrittzahlen rundet, liegt mit den langen Schritten meist daneben, mit den kurzen selten. Die Reduktion nach Lagrange und Gauß macht aus dem langen Paar das kurze, ohne die Punkte zu ändern. Die Demo zählt, wie oft Runden danebenliegt.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/gitterbasis-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert Lagrange-Gauß", expanded=True):
     st.markdown(
         """
@@ -270,6 +283,26 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/gitterbasis-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind zwei ganze Zahlen m und a. Gesucht sind eine kurze Basis des Gitters aller Punkte (x, y) mit y ≡ a·x (mod m) und der Anteil der Ziele, bei denen Runden nicht den nächsten Gitterpunkt liefert.
+
+| Symbol | Bedeutung |
+|---|---|
+| $m$, $a$ | Modul und Multiplikator des Generators x → a·x mod m |
+| $L$ | Gitter aller ganzzahligen Punkte (x, y) mit y ≡ a·x (mod m) |
+| $b_1$, $b_2$ | Basisvektoren (Zeilen der Basismatrix B) |
+| $g_{ij}$ | Skalarprodukte b_i·b_j (Gram-Matrix) |
+| $\mu$ | g₁₂ ÷ g₁₁, die Schiefe der Basis |
+| $S_2$ | Güte des Gitters, höchstens 1 |
+| $f$ | Fehleranteil des Rundens |
+| $k$, $l$ | |g₁₂| ÷ g₁₁ und |g₁₂| ÷ g₂₂ der reduzierten Basis |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/gitterbasis-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(T.MATHE_LESEHILFE)
     st.markdown(T.MATHE_FORMELN)
 
