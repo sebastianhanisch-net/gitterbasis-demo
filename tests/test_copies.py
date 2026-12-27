@@ -11,7 +11,7 @@ ABLAGE = WURZEL.parent
 SHA256 = {
     "gtb_rng.py": "d69b2b2fd67c1234cc0d79249676a662a2189d02803eea7d2edfb04b7a505a3f",
     "modul_frisch.py": "68af7784ee3c1774c48837c5764a4981691c04bd89dad833c2528fae61f68b2f",
-    "tests/test_modul_frisch.py": "ca16cfa0936e6f53251e1d8435b23341278d0bdfeb7485ef7284f3577c8f9a8b",
+    "tests/test_modul_frisch.py": "6d7f23f85873543f12f5ba66391064c6177ff78caa7e9eb071140c5c5c87a01d",
 }
 QUELLEN = {
     "gtb_rng.py": ABLAGE / "sebastianhanisch-website" / "tools" / "templates" / "rng_splitmix64_exact.py",
